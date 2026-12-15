@@ -18,19 +18,13 @@ keyframes slideLeftAnimation {
     padding: 20px;
 }
 body {
-  display: flex;
-  flex-direction: column;
-  justify-content: center;
-  align-items: center;
-  min-height: 100vh;
   background-color: black;
   color: white;
   margin: 0;
   padding: 60px;
   font-family: 'Arial', sans-serif;
   text-align: center;
-}
-
+  }
 h1 {
   text-transform: uppercase;
   text-align: center;
