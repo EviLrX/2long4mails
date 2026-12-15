@@ -18,6 +18,11 @@ keyframes slideLeftAnimation {
     padding: 20px;
 }
 body {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
   background-color: black;
   color: white;
   margin: 0;
