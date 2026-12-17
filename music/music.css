@@ -13,9 +13,21 @@ keyframes slideLeftAnimation {
   animation-fill-mode: both;
 }
 .content {
-    max-width: 900px;
-    margin: 0 auto;
-    padding: 20px;
+}
+.content {
+    margin-inline: calc(
+        var(--pillar-width) +
+        var(--pillar-edge) + 30px
+    );
+
+    padding: 40px 20px;
+    text-align: center;
+}
+
+.content audio {
+    display: block;
+    margin: 20px auto;
+    max-width: 100%;
 }
 body {
   background-color: black;
